@@ -1,7 +1,7 @@
 {
- "key": "4720cc7a",
+ "key": "8fbdec3a",
  "stars": 7,
- "contributions": 184,
+ "contributions": 185,
  "repos": 7,
  "followers": 6,
  "languages": [
@@ -111,7 +111,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 17,
     "today": true
    },
@@ -157,36 +157,6 @@
     "browser",
     "debloat",
     "privacy"
-   ]
-  },
-  {
-   "name": "CleanMe",
-   "url": "https://github.com/naplon74/CleanMe",
-   "text": "Lock your keyboard for cleaning purpose. Windows & Linux",
-   "fork": false,
-   "stars": 2,
-   "language": null,
-   "topics": [
-    "gnome",
-    "gtk4",
-    "linux",
-    "python",
-    "unix",
-    "windows"
-   ]
-  },
-  {
-   "name": "magisk-pluskey",
-   "url": "https://github.com/naplon74/magisk-pluskey",
-   "text": "Magisk module for OnePlus \"Plus key\"",
-   "fork": false,
-   "stars": 1,
-   "language": "Shell",
-   "topics": [
-    "android",
-    "magisk",
-    "magisk-module",
-    "oneplus"
    ]
   }
  ],
