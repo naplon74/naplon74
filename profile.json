@@ -113,7 +113,7 @@
       "gitRE",
       "CleanMe",
       "magisk-pluskey",
-      "brave-linux-debloat"
+      "brave-unix-debloat"
     ],
     "overrides": {
       "CleanMe": {
@@ -122,7 +122,7 @@
       "magisk-pluskey": {
         "icon": "brand:oneplus"
       },
-      "brave-linux-debloat": {
+      "brave-unix-debloat": {
         "icon": "brand:brave"
       }
     },
