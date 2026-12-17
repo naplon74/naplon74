@@ -1,7 +1,7 @@
 {
- "key": "d24c6084",
+ "key": "78bc4859",
  "stars": 6,
- "contributions": 179,
+ "contributions": 183,
  "repos": 7,
  "followers": 6,
  "languages": [
@@ -106,17 +106,21 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 6
  },
  "pins": [
@@ -139,8 +143,8 @@
    ]
   },
   {
-   "name": "brave-linux-debloat",
-   "url": "https://github.com/naplon74/brave-linux-debloat",
+   "name": "brave-unix-debloat",
+   "url": "https://github.com/naplon74/brave-unix-debloat",
    "text": "A simple bash script to debloat Brave browser on Linux.",
    "fork": false,
    "stars": 3,
@@ -188,8 +192,8 @@
  ],
  "all": [
   {
-   "name": "brave-linux-debloat",
-   "url": "https://github.com/naplon74/brave-linux-debloat",
+   "name": "brave-unix-debloat",
+   "url": "https://github.com/naplon74/brave-unix-debloat",
    "text": "A simple bash script to debloat Brave browser on Linux.",
    "fork": false,
    "stars": 3,

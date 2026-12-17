@@ -10,7 +10,7 @@
 
 <a href="https://github.com/naplon74/gitRE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gitre-dark.svg"><img src="assets/project-gitre-light.svg" width="49%" alt="gitRE"></picture></a>&nbsp;<a href="https://github.com/naplon74/CleanMe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cleanme-dark.svg"><img src="assets/project-cleanme-light.svg" width="49%" alt="CleanMe"></picture></a>
 
-<a href="https://github.com/naplon74/magisk-pluskey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-magisk-pluskey-dark.svg"><img src="assets/project-magisk-pluskey-light.svg" width="49%" alt="magisk-pluskey"></picture></a>&nbsp;<a href="https://github.com/naplon74/brave-linux-debloat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-brave-linux-debloat-dark.svg"><img src="assets/project-brave-linux-debloat-light.svg" width="49%" alt="brave-linux-debloat"></picture></a>
+<a href="https://github.com/naplon74/magisk-pluskey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-magisk-pluskey-dark.svg"><img src="assets/project-magisk-pluskey-light.svg" width="49%" alt="magisk-pluskey"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
