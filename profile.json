@@ -17,7 +17,10 @@
     "wave",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "streak",
+    "buttons"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
@@ -31,7 +34,7 @@
       },
       {
         "icon": "code",
-        "label": "Bash · Python · Web"
+        "label": "Bash · Python"
       }
     ]
   },
@@ -44,10 +47,10 @@
       },
       {
         "icon": "computer",
-        "label": "Linux & Windows"
+        "label": "Unix & Windows"
       },
       {
-        "icon": "network_check",
+        "icon": "speed",
         "label": "Aspire to be a network technician"
       }
     ]
@@ -59,10 +62,6 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:cisco",
-            "label": "Cisco IOS"
-          },
-          {
             "icon": "brand:python",
             "label": "Python"
           },
@@ -71,11 +70,11 @@
             "label": "Bash"
           },
           {
-            "icon": "terminal",
-            "label": "PowerShell"
+            "icon": "brand:cisco",
+            "label": "Cisco IOS"
           },
           {
-            "icon": "link",
+            "icon": "language",
             "label": "Web"
           }
         ]
@@ -88,20 +87,20 @@
             "label": "Git"
           },
           {
-            "icon": "brand:github",
-            "label": "GitHub"
-          },
-          {
-            "icon": "brand:linux",
-            "label": "Linux"
+            "icon": "brand:vscodium",
+            "label": "VSCodium"
           },
           {
             "icon": "brand:cloudflare",
             "label": "Cloudflare"
           },
           {
-            "icon": "brand:vscodium",
-            "label": "VSCodium"
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:freebsd",
+            "label": "BSD"
           }
         ]
       }
@@ -111,21 +110,9 @@
     "source": "manual",
     "repos": [
       "gitRE",
-      "CleanMe",
-      "magisk-pluskey",
       "brave-unix-debloat"
     ],
-    "overrides": {
-      "CleanMe": {
-        "icon": "cleaning"
-      },
-      "magisk-pluskey": {
-        "icon": "brand:oneplus"
-      },
-      "brave-unix-debloat": {
-        "icon": "brand:brave"
-      }
-    },
+    "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -155,31 +142,27 @@
       {
         "icon": "brand:discord",
         "url": "https://discord.com/users/828866578614452236"
-      },
-      {
-        "icon": "mail",
-        "url": "naplon@ik.me"
       }
     ],
     "variant": "chip",
     "fill": "tonal",
-    "card": true
+    "card": true,
+    "shape": "soft"
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://naplon.xyz",
+        "url": "https://example.com",
         "style": "filled"
       },
       {
         "icon": "book_2",
         "label": "All repositories",
-        "url": "https://github.com/naplon74?tab=repositories",
+        "url": "",
         "style": "tonal"
       }
-    ],
-    "card": false
+    ]
   }
 }
