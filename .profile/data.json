@@ -1,6 +1,6 @@
 {
- "key": "78bc4859",
- "stars": 6,
+ "key": "d3d45efa",
+ "stars": 7,
  "contributions": 183,
  "repos": 7,
  "followers": 6,
@@ -180,7 +180,7 @@
    "url": "https://github.com/naplon74/magisk-pluskey",
    "text": "Magisk module for OnePlus \"Plus key\"",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Shell",
    "topics": [
     "android",
@@ -225,6 +225,20 @@
    ]
   },
   {
+   "name": "magisk-pluskey",
+   "url": "https://github.com/naplon74/magisk-pluskey",
+   "text": "Magisk module for OnePlus \"Plus key\"",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": [
+    "android",
+    "magisk",
+    "magisk-module",
+    "oneplus"
+   ]
+  },
+  {
    "name": "naplon74",
    "url": "https://github.com/naplon74/naplon74",
    "text": "",
@@ -250,20 +264,6 @@
    "stars": 0,
    "language": null,
    "topics": []
-  },
-  {
-   "name": "magisk-pluskey",
-   "url": "https://github.com/naplon74/magisk-pluskey",
-   "text": "Magisk module for OnePlus \"Plus key\"",
-   "fork": false,
-   "stars": 0,
-   "language": "Shell",
-   "topics": [
-    "android",
-    "magisk",
-    "magisk-module",
-    "oneplus"
-   ]
   },
   {
    "name": "gitRE",
