@@ -6,7 +6,7 @@
 <br />
 
 [![Website](https://img.shields.io/badge/Website-naplon.xyz-111827?style=flat-square&logo=firefox&logoColor=6EE7B7)](https://naplon.xyz)
-[![Discord](https://img.shields.io/badge/Discord-naplon-111827?style=flat-square&logo=discord&logoColor=5865F2)](https://discord.com/users/828866578614452236)
+[![Discord](https://img.shields.io/badge/Discord-naplon_-111827?style=flat-square&logo=discord&logoColor=5865F2)](https://discord.com/users/828866578614452236)
 
 </div>
 
