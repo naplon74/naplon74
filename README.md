@@ -54,5 +54,5 @@ Volunteer French translator for [Raye Linux](https://github.com/Raye-Linux), hel
 ---
 
 <div align="center">
-<sub>© 2026 naplon74</sub>
+<sub>© 2027 naplon74</sub>
 </div>
